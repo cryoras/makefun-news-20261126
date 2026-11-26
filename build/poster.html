@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The World in One Day — 26 November 2026</title>
+  <style>
+    :root { color-scheme: light; --paper: #f7f3ea; --ink: #141414; --red: #b3202c; }
+    * { box-sizing: border-box; }
+    html, body { width: 1024px; height: 1024px; margin: 0; }
+    body { background: var(--paper); color: var(--ink); font-family: Arial, Helvetica, sans-serif; }
+    .page { width: 1024px; height: 1024px; padding: 27px 40px 22px; display: flex; flex-direction: column; }
+    .masthead { text-align: center; padding-bottom: 17px; border-bottom: 4px double var(--ink); }
+    .edition { display: flex; justify-content: space-between; font-size: 10px; font-weight: 700; letter-spacing: 1.8px; margin-bottom: 10px; }
+    h1 { margin: 0; font: bold 44px/1.12 Georgia, serif; letter-spacing: -1.6px; }
+    .date { margin: 8px 0 7px; color: var(--red); font-size: 48px; line-height: 1; font-weight: 800; letter-spacing: -1.5px; }
+    .subline { margin: 0; font-size: 12px; line-height: 18px; font-weight: 700; letter-spacing: 1.6px; }
+    .stories { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(3, 1fr); column-gap: 40px; flex: 1; min-height: 0; position: relative; }
+    .stories::before { content: ''; position: absolute; top: 19px; bottom: 19px; left: 50%; border-left: 1px solid #14141440; }
+    .story { padding: 15px 0 15px; border-bottom: 1px solid #14141466; min-width: 0; }
+    .story:nth-last-child(-n+2) { border-bottom: 0; }
+    .card-top { display: flex; align-items: center; justify-content: space-between; height: 42px; }
+    .kicker { background: var(--red); color: var(--paper); padding: 5px 8px 4px; font-size: 11px; line-height: 14px; letter-spacing: 1.3px; font-weight: 700; }
+    .symbol { width: 54px; height: 42px; overflow: visible; fill: none; stroke: var(--ink); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .accent { stroke: var(--red); }
+    .solid { fill: var(--red); stroke: none; }
+    h2 { margin: 8px 0 10px; font: bold 30px/1.12 Georgia, serif; letter-spacing: -.65px; }
+    .deck { margin: 0; font-size: 20px; line-height: 1.29; letter-spacing: -.22px; }
+    footer { height: 45px; flex-shrink: 0; background: var(--ink); color: var(--paper); display: flex; align-items: center; justify-content: center; font-size: 14px; letter-spacing: .15px; }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="masthead">
+      <div class="edition"><span>THE DAILY PICTURE</span><span>6 STORIES · 1 WORLD</span></div>
+      <h1>THE WORLD IN ONE DAY</h1>
+      <p class="date">26 NOVEMBER 2026</p>
+      <p class="subline">WORLD NEWS — THURSDAY 26 NOVEMBER 2026</p>
+    </header>
+    <section class="stories" aria-label="Six world news stories">
+      <article class="story">
+        <div class="card-top"><span class="kicker">TRADE</span>
+          <svg class="symbol" viewBox="0 0 60 48" aria-label="Rising tariff chart"><path d="M5 40H55M9 40V28H18V40M25 40V21H34V40"/><path class="accent" d="M41 40V13H50V40M8 21L24 13L35 16L52 4M43 4H52V13"/></svg>
+        </div>
+        <h2>Trump unveils new tariffs<br>on 14 economies</h2>
+        <p class="deck">China faces duties of up to 20%; a public<br>hearing is set for 25 January.</p>
+      </article>
+      <article class="story">
+        <div class="card-top"><span class="kicker">UKRAINE WAR</span>
+          <svg class="symbol" viewBox="0 0 60 48" aria-label="Shield over a city"><path d="M8 40V27H17V40M19 40V20H29V40M31 40V28H41V40M5 41H47"/><path class="accent" d="M39 4L52 9V19C52 28 46 32 39 36C32 32 26 28 26 19V9Z"/><path class="accent" d="M39 12V22M39 27V28"/></svg>
+        </div>
+        <h2>Russian missiles strike Kyiv;<br>seven wounded</h2>
+        <p class="deck">Ukraine says it damaged five Russian jets<br>at an airbase east of Moscow.</p>
+      </article>
+      <article class="story">
+        <div class="card-top"><span class="kicker">ENERGY</span>
+          <svg class="symbol" viewBox="0 0 60 48" aria-label="Oil tanker at sea"><path d="M5 28H55L48 38H13ZM13 28V21H43V28M18 21V16H23V21M39 21V11H48V28M43 11V6"/><path class="accent" d="M5 43Q10 39 15 43T25 43T35 43T45 43T55 43"/><path class="solid" d="M29 5C27 9 24 12 24 15A5 5 0 0 0 34 15C34 12 31 9 29 5Z"/></svg>
+        </div>
+        <h2>Tankers hit by mines near<br>the Strait of Hormuz</h2>
+        <p class="deck">Iran says a supertanker carrying over<br>2 million barrels was struck.</p>
+      </article>
+      <article class="story">
+        <div class="card-top"><span class="kicker">GAZA</span>
+          <svg class="symbol" viewBox="0 0 60 48" aria-label="Olive branch"><path d="M11 42L45 8"/><path d="M18 35Q5 32 9 22Q20 23 23 30M27 26Q14 23 18 13Q29 14 32 21M35 18Q31 6 43 4Q49 12 40 15"/><path class="accent" d="M23 30Q29 40 38 35Q37 24 29 24M33 20Q41 29 50 22Q47 12 40 13"/><path class="accent" d="M7 6L13 12M13 6L7 12"/></svg>
+        </div>
+        <h2>Israeli strikes kill at least<br>nine in Gaza</h2>
+        <p class="deck">A third straight night of attacks despite<br>a year-old ceasefire.</p>
+      </article>
+      <article class="story">
+        <div class="card-top"><span class="kicker">EGYPT</span>
+          <svg class="symbol" viewBox="0 0 60 48" aria-label="Fuel tanker and fire"><path d="M5 32H41V23H49L55 31V39H5ZM41 32H55M46 26V31H51M7 32V24H31"/><circle cx="15" cy="39" r="4" fill="#f7f3ea"/><circle cx="45" cy="39" r="4" fill="#f7f3ea"/><path class="accent" d="M25 26C14 20 20 13 23 10C23 15 27 15 27 9V3C36 10 42 17 36 23C34 26 30 27 25 26Z"/></svg>
+        </div>
+        <h2>Fuel tanker fire kills 31<br>near Cairo</h2>
+        <p class="deck">The blaze on the Ring Road chars 27 vehicles;<br>the driver is arrested.</p>
+      </article>
+      <article class="story">
+        <div class="card-top"><span class="kicker">SPACE</span>
+          <svg class="symbol" viewBox="0 0 60 48" aria-label="Satellite in orbit"><path d="M23 18L30 11L40 21L33 28ZM23 19L15 27L7 19L15 11ZM34 27L42 19L50 27L42 35ZM26 15L36 25M11 15L19 23M38 23L46 31M26 24L20 30M18 28L22 32"/><path class="accent" d="M6 38C14 46 39 46 51 36M46 7L49 3M51 12L56 10M14 5L12 3"/><circle class="solid" cx="53" cy="34" r="2.5"/></svg>
+        </div>
+        <h2>SpaceX cleared for<br>one million satellites</h2>
+        <p class="deck">US regulators approve a record<br>orbital constellation.</p>
+      </article>
+    </section>
+    <footer>Six stories from Thursday 26 November 2026 · Compiled from wire reports</footer>
+  </main>
+</body>
+</html>
